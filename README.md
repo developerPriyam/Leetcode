@@ -217,6 +217,7 @@ LeetCode-DSA-Journey/
 | [1344-angle-between-hands-of-a-clock](https://github.com/developerPriyam/Leetcode/tree/master/1344-angle-between-hands-of-a-clock) |
 | [1352-product-of-the-last-k-numbers](https://github.com/developerPriyam/Leetcode/tree/master/1352-product-of-the-last-k-numbers) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/developerPriyam/Leetcode/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
+| [1753-maximum-score-from-removing-stones](https://github.com/developerPriyam/Leetcode/tree/master/1753-maximum-score-from-removing-stones) |
 | [2409-count-days-spent-together](https://github.com/developerPriyam/Leetcode/tree/master/2409-count-days-spent-together) |
 | [3360-stone-removal-game](https://github.com/developerPriyam/Leetcode/tree/master/3360-stone-removal-game) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/developerPriyam/Leetcode/tree/master/3411-maximum-subarray-with-equal-products) |
@@ -242,6 +243,7 @@ LeetCode-DSA-Journey/
 | [0055-jump-game](https://github.com/developerPriyam/Leetcode/tree/master/0055-jump-game) |
 | [0621-task-scheduler](https://github.com/developerPriyam/Leetcode/tree/master/0621-task-scheduler) |
 | [0881-boats-to-save-people](https://github.com/developerPriyam/Leetcode/tree/master/0881-boats-to-save-people) |
+| [1753-maximum-score-from-removing-stones](https://github.com/developerPriyam/Leetcode/tree/master/1753-maximum-score-from-removing-stones) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/developerPriyam/Leetcode/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/developerPriyam/Leetcode/tree/master/3946-maximum-number-of-items-from-sale-i) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/developerPriyam/Leetcode/tree/master/3947-maximum-number-of-items-from-sale-ii) |
@@ -313,6 +315,7 @@ LeetCode-DSA-Journey/
 | ------- |
 | [0621-task-scheduler](https://github.com/developerPriyam/Leetcode/tree/master/0621-task-scheduler) |
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/developerPriyam/Leetcode/tree/master/1606-find-servers-that-handled-most-number-of-requests) |
+| [1753-maximum-score-from-removing-stones](https://github.com/developerPriyam/Leetcode/tree/master/1753-maximum-score-from-removing-stones) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/developerPriyam/Leetcode/tree/master/3947-maximum-number-of-items-from-sale-ii) |
 ## Ordered Set
 |  |
