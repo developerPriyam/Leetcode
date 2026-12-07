@@ -98,6 +98,7 @@ LeetCode-DSA-Journey/
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/developerPriyam/Leetcode/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/developerPriyam/Leetcode/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0621-task-scheduler](https://github.com/developerPriyam/Leetcode/tree/master/0621-task-scheduler) |
+| [0729-my-calendar-i](https://github.com/developerPriyam/Leetcode/tree/master/0729-my-calendar-i) |
 | [0739-daily-temperatures](https://github.com/developerPriyam/Leetcode/tree/master/0739-daily-temperatures) |
 | [0877-stone-game](https://github.com/developerPriyam/Leetcode/tree/master/0877-stone-game) |
 | [0881-boats-to-save-people](https://github.com/developerPriyam/Leetcode/tree/master/0881-boats-to-save-people) |
@@ -288,6 +289,7 @@ LeetCode-DSA-Journey/
 | ------- |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/developerPriyam/Leetcode/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0222-count-complete-tree-nodes](https://github.com/developerPriyam/Leetcode/tree/master/0222-count-complete-tree-nodes) |
+| [0729-my-calendar-i](https://github.com/developerPriyam/Leetcode/tree/master/0729-my-calendar-i) |
 | [1201-ugly-number-iii](https://github.com/developerPriyam/Leetcode/tree/master/1201-ugly-number-iii) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/developerPriyam/Leetcode/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [3934-smallest-unique-subarray](https://github.com/developerPriyam/Leetcode/tree/master/3934-smallest-unique-subarray) |
@@ -326,10 +328,12 @@ LeetCode-DSA-Journey/
 ## Ordered Set
 |  |
 | ------- |
+| [0729-my-calendar-i](https://github.com/developerPriyam/Leetcode/tree/master/0729-my-calendar-i) |
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/developerPriyam/Leetcode/tree/master/1606-find-servers-that-handled-most-number-of-requests) |
 ## Segment Tree
 |  |
 | ------- |
+| [0729-my-calendar-i](https://github.com/developerPriyam/Leetcode/tree/master/0729-my-calendar-i) |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/developerPriyam/Leetcode/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
 ## Queue
 |  |
@@ -360,6 +364,7 @@ LeetCode-DSA-Journey/
 ## Design
 |  |
 | ------- |
+| [0729-my-calendar-i](https://github.com/developerPriyam/Leetcode/tree/master/0729-my-calendar-i) |
 | [1352-product-of-the-last-k-numbers](https://github.com/developerPriyam/Leetcode/tree/master/1352-product-of-the-last-k-numbers) |
 | [1357-apply-discount-every-n-orders](https://github.com/developerPriyam/Leetcode/tree/master/1357-apply-discount-every-n-orders) |
 ## Data Stream
