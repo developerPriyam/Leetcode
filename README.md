@@ -135,6 +135,7 @@ LeetCode-DSA-Journey/
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/developerPriyam/Leetcode/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/developerPriyam/Leetcode/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
 | [3884-first-matching-character-from-both-ends](https://github.com/developerPriyam/Leetcode/tree/master/3884-first-matching-character-from-both-ends) |
+| [3983-subsequence-after-one-replacement](https://github.com/developerPriyam/Leetcode/tree/master/3983-subsequence-after-one-replacement) |
 ## String
 |  |
 | ------- |
@@ -152,6 +153,7 @@ LeetCode-DSA-Journey/
 | [3561-resulting-string-after-adjacent-removals](https://github.com/developerPriyam/Leetcode/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3884-first-matching-character-from-both-ends](https://github.com/developerPriyam/Leetcode/tree/master/3884-first-matching-character-from-both-ends) |
 | [3894-traffic-signal-color](https://github.com/developerPriyam/Leetcode/tree/master/3894-traffic-signal-color) |
+| [3983-subsequence-after-one-replacement](https://github.com/developerPriyam/Leetcode/tree/master/3983-subsequence-after-one-replacement) |
 ## String Matching
 |  |
 | ------- |
