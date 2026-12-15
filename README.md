@@ -111,6 +111,7 @@ LeetCode-DSA-Journey/
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/developerPriyam/Leetcode/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/developerPriyam/Leetcode/tree/master/1606-find-servers-that-handled-most-number-of-requests) |
 | [1672-richest-customer-wealth](https://github.com/developerPriyam/Leetcode/tree/master/1672-richest-customer-wealth) |
+| [1992-find-all-groups-of-farmland](https://github.com/developerPriyam/Leetcode/tree/master/1992-find-all-groups-of-farmland) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/developerPriyam/Leetcode/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2150-find-all-lonely-numbers-in-the-array](https://github.com/developerPriyam/Leetcode/tree/master/2150-find-all-lonely-numbers-in-the-array) |
 | [2225-find-players-with-zero-or-one-losses](https://github.com/developerPriyam/Leetcode/tree/master/2225-find-players-with-zero-or-one-losses) |
@@ -328,6 +329,7 @@ LeetCode-DSA-Journey/
 | ------- |
 | [0073-set-matrix-zeroes](https://github.com/developerPriyam/Leetcode/tree/master/0073-set-matrix-zeroes) |
 | [1672-richest-customer-wealth](https://github.com/developerPriyam/Leetcode/tree/master/1672-richest-customer-wealth) |
+| [1992-find-all-groups-of-farmland](https://github.com/developerPriyam/Leetcode/tree/master/1992-find-all-groups-of-farmland) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/developerPriyam/Leetcode/tree/master/2088-count-fertile-pyramids-in-a-land) |
 ## Monotonic Stack
 |  |
@@ -377,6 +379,7 @@ LeetCode-DSA-Journey/
 | ------- |
 | [1202-smallest-string-with-swaps](https://github.com/developerPriyam/Leetcode/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/developerPriyam/Leetcode/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+| [1992-find-all-groups-of-farmland](https://github.com/developerPriyam/Leetcode/tree/master/1992-find-all-groups-of-farmland) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/developerPriyam/Leetcode/tree/master/3331-find-subtree-sizes-after-changes) |
 ## Design
 |  |
@@ -444,6 +447,7 @@ LeetCode-DSA-Journey/
 | ------- |
 | [1202-smallest-string-with-swaps](https://github.com/developerPriyam/Leetcode/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/developerPriyam/Leetcode/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+| [1992-find-all-groups-of-farmland](https://github.com/developerPriyam/Leetcode/tree/master/1992-find-all-groups-of-farmland) |
 ## Topological Sort
 |  |
 | ------- |
