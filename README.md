@@ -125,6 +125,7 @@ LeetCode-DSA-Journey/
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/developerPriyam/Leetcode/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
 | [3693-climbing-stairs-ii](https://github.com/developerPriyam/Leetcode/tree/master/3693-climbing-stairs-ii) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/developerPriyam/Leetcode/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
+| [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/developerPriyam/Leetcode/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 | [3934-smallest-unique-subarray](https://github.com/developerPriyam/Leetcode/tree/master/3934-smallest-unique-subarray) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/developerPriyam/Leetcode/tree/master/3946-maximum-number-of-items-from-sale-i) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/developerPriyam/Leetcode/tree/master/3947-maximum-number-of-items-from-sale-ii) |
@@ -395,6 +396,7 @@ LeetCode-DSA-Journey/
 |  |
 | ------- |
 | [3411-maximum-subarray-with-equal-products](https://github.com/developerPriyam/Leetcode/tree/master/3411-maximum-subarray-with-equal-products) |
+| [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/developerPriyam/Leetcode/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 ## Number Theory
 |  |
 | ------- |
